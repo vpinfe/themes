@@ -40,6 +40,10 @@
     "Trifecta": {
       "name": "Trifecta",
       "url": "https://github.com/emb417/vpinfe-theme-trifecta"
+    },
+    "Community-MOD": {
+      "name": "Community-MOD",
+      "url": "https://github.com/monoculero/Community-MOD"
     }
   }
 }
